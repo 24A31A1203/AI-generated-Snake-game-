@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-cyan: #00ffff;
+  --color-neon-magenta: #ff00ff;
+  --color-neon-lime: #39ff14;
+  --color-neon-yellow: #fff01f;
+}
+
+@layer utilities {
+  .glow-cyan {
+    box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+  }
+  .glow-magenta {
+    box-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+  }
+  .glow-lime {
+    box-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14;
+  }
+  .text-glow-cyan {
+    text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff;
+  }
+  .text-glow-magenta {
+    text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff;
+  }
+}
